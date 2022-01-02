@@ -1,6 +1,6 @@
 # Setup
 
 # First time use
-[Link]()
+[Link](User-instructions#setup)
 
 # 
